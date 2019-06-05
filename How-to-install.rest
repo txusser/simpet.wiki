@@ -1,4 +1,4 @@
-Welcome to the SimPET wiki!
+## ****Welcome to the SimPET wiki!
 
 SimPET is intended to automatize the process of simulating and reconstructing PET images. It also provides interfaces to easilly obtain realistic activity maps for Monte Carlo (MC) simulation by applying the BrainViset methodology.
 
