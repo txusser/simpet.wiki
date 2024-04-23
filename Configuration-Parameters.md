@@ -6,9 +6,13 @@
 
 
 - **dir_stir**: The directory where STIR is installed. This should be configured during the SimPET installation, but it can be modified if you want to use a different STIR version (compatibility is not guaranteed).
+
 - **dir_simset**: The directory where SimSET is installed. This should be configured during the SimPET installation, but it can be modified if you want to use a different SimSET version (compatibility is not guaranteed).
-- **matlab_mcr_path**: path to MATLAB MCR, needed to run SPM12 standalone.
+
+- **matlab_mcr_path**: path to MATLAB MCR, needed to run SPM12 standalone (see Next parameter).
+
 - **spm_path**: path to SPM12 standalone. This is needed for BrainVISET, to segment the MRI and generate iteration 0 maps. If you don't know how to install SPM12 standalone, please check [CAT12 Standalone](https://github.com/ChristianGaser/cat12?tab=readme-ov-file#download-standalone-version-no-need-for-matlab-licene)
+
 - **dir_data_path**: path to directory with patients or subjects.
 - **dir_results_path**: path to store the results of the simulation + reconstruction.
 
