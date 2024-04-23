@@ -17,7 +17,7 @@ To activate stratification in SimPET, you should:
 
 # Forced detection
 
-When forced detection is used, copies of photons are forced to scatter toward the tomograph somewhere within the volume visible to from the tomograph, and copies of photons within this volume are forced to pass through the attenuation to the tomograph.
+When forced detection is used, copies of photons are forced to scatter toward the tomograph somewhere within the volume visible to from the tomograph, and copies of photons within this volume are forced to pass through the attenuation to the tomograph ([figure 4](https://depts.washington.edu/simset/html/user_guide/phg.html#figure4))
 
 # Forced non-absortion
 
