@@ -1,10 +1,12 @@
-# Project
+# Project Goasl
 
-The SIMPET project is intended to allow to setup and launch MC simulation on a simple way. It provides functionalities to: 
+The SIMPET project is intended to allow to setup and launch MC simulation in a simple way. It provides functionalities to: 
 
-- Extract simple activity and attenuation maps from PET/MR images.
-- Apply the BrainViset procedure to obtain realistic Activity and Attenuation maps.
-- Run Analytic simulations using STIR simulation procedure and MC simulation using SimSET.
+- Extract simple activity and attenuation maps from PET/MR co-registered images using the brainVISET methodology.
+-> [BrainVISET Original Paper](https://ieeexplore.ieee.org/document/6819831)
+
+- Run MC simulations using SimSET and provide reconstructed images using STIR.
+-> [SimPET implementation](https://aapm.onlinelibrary.wiley.com/doi/10.1002/mp.14838)
 
 # Installation
 
