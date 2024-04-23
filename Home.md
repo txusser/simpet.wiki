@@ -1,4 +1,4 @@
-# Project Goasl
+# Project Goals
 
 The SIMPET project is intended to allow to setup and launch MC simulation in a simple way. It provides functionalities to: 
 
@@ -7,6 +7,8 @@ The SIMPET project is intended to allow to setup and launch MC simulation in a s
 
 - Run MC simulations using SimSET and provide reconstructed images using STIR.
 -> [SimPET implementation](https://aapm.onlinelibrary.wiley.com/doi/10.1002/mp.14838)
+
+- Present a framework for the community to validate and use MC models of different scanners in a simple, collaborative framework
 
 # Installation
 
