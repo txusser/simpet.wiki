@@ -2,9 +2,9 @@
 
 SimPET configuration file offers the option to activate 3 importance sampling techniques that are avaliable in SimSET. These are the following:
 
-stratification: "true"
-forced_detection: "false"
-forced_non_absortion: "false"
+- stratification: "true"
+- forced_detection: "false"
+- forced_non_absortion: "false"
 
 Importance sampling is a way of accelerating convergence of the estimates of SimSET's histogrammed output. The three techniques are described bellow, but a more detailed description is provided in SimSET documentation ([Importance Sampling](https://depts.washington.edu/simset/html/user_guide/phg.html#importance_sampling))
 
