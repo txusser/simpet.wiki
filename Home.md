@@ -1,7 +1,3 @@
-![Logo](docs/_static/logo.png)
-
-***
-
 # Project
 
 The SIMPET project is intended to allow to setup and launch MC simulation on a simple way. It provides functionalities to: 
