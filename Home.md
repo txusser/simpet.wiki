@@ -10,7 +10,7 @@ The SIMPET project is intended to allow to setup and launch MC simulation in a s
 
 - Present a framework for the community to validate and use MC models of different scanners in a simple, collaborative framework
 
-# Installation
+# Suggested Installation Process
 
 1. Install [Git LFS](https://git-lfs.com/).
 2. Clone the repository by adding the `--recurse-submodules` flag:
