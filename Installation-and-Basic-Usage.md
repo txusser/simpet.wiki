@@ -51,6 +51,8 @@ make dummy-data
 python3.9 scripts/experiment.py
 ```
 
+# Usage
+
 To make the most of this version of the project is strongly recommended to be familiar with [facebook-hydra](https://hydra.cc). The configuration of a given simulation (and reconstruction) is split into 3 groups: `global` configuration, `params`, configuration and `scanner` configuration (examples given below). The `scanner` group is a subgroup of `params` group and `params` is a subgroup of the `global` configuration.
 
 - Example of [`global`](configs/config_test.yaml) configuration.
