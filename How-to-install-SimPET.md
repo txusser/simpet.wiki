@@ -1,4 +1,4 @@
-# Installtion
+# 
 
 1. Install [Git LFS](https://git-lfs.com/).
 2. Clone the repository by adding the `--recurse-submodules` flag:
